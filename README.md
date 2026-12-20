@@ -71,14 +71,5 @@ InterviewPulse/
 └── requirements.txt      Python dependencies
 ```
 
-## Tests
-```powershell
-python -m unittest discover -s tests -v
-```
 
-## Resume description
-**InterviewPulse | AI-Based Mock Interview Platform**
-- Built a Flask-based interview preparation application with adaptive role-specific question selection, answer submission, scoring, and feedback.
-- Integrated an optional AI API, rule-based NLP fallback, SQLite/MySQL persistence, and responsive animated dashboard with performance analytics.
 
-Only claim AI API and MySQL usage as tested integrations after configuring and verifying them yourself.
