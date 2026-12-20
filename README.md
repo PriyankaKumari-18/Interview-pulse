@@ -1,6 +1,9 @@
 # InterviewPulse — AI-Based Mock Interview Platform
 
 A responsive Flask web application for graduation and placement interview preparation. Practice technical, HR, and mixed interviews, receive question-level feedback, and view performance trends.
+<img width="1896" height="860" alt="Screenshot 2026-12-20 141505" src="https://github.com/user-attachments/assets/8d81d560-c016-4b70-8bab-820a291d524e" />
+
+<img width="1897" height="860" alt="Screenshot 2026-12-20 141527" src="https://github.com/user-attachments/assets/4f552ad3-7bb7-43af-9810-f44b32a1be7b" />
 
 ## Features
 - Responsive animated dashboard, three color themes (midnight violet, ocean teal, light), progress bars, performance chart.
