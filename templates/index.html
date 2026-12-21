@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en" data-theme="midnight">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#111222"><title>InterviewPulse — Your interview coach</title><link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}"><script defer src="{{ url_for('static', filename='app.js') }}"></script></head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" class="svg-sprite" aria-hidden="true">
+<symbol id="i-logo" viewBox="0 0 24 24"><path d="M2 12h4l3-7 4 14 3-7h6"/></symbol>
+<symbol id="i-home" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></symbol>
+<symbol id="i-play" viewBox="0 0 24 24"><path d="m9 5 12 7-12 7z"/><circle cx="12" cy="12" r="10"/></symbol>
+<symbol id="i-history" viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 3-6.7L3 8m0-5v5h5m4-2v6l4 2"/></symbol>
+<symbol id="i-settings" viewBox="0 0 24 24"><path d="M12 2v3m0 14v3M2 12h3m14 0h3M5 5l2 2m10 10 2 2M5 19l2-2M17 7l2-2"/><circle cx="12" cy="12" r="5"/></symbol>
+<symbol id="i-code" viewBox="0 0 24 24"><path d="m8 6-6 6 6 6m8-12 6 6-6 6m-3-15-2 18"/></symbol>
+<symbol id="i-message" viewBox="0 0 24 24"><path d="M21 11.5a8.5 8.5 0 0 1-8.5 8.5H4l1.5-4.5A8.5 8.5 0 1 1 21 11.5Z"/><path d="M8 10h8m-8 4h5"/></symbol>
+<symbol id="i-sparkle" viewBox="0 0 24 24"><path d="M12 2c0 6-4 10-10 10 6 0 10 4 10 10 0-6 4-10 10-10-6 0-10-4-10-10ZM20 2v4m-2-2h4"/></symbol>
+<symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"/></symbol>
+<symbol id="i-zap" viewBox="0 0 24 24"><path d="m13 2-9 12h7l-1 8 10-12h-7z"/></symbol>
+<symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></symbol>
+<symbol id="i-chart" viewBox="0 0 24 24"><path d="M3 3v18h18M7 15l4-5 4 3 5-7"/></symbol>
+<symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+<symbol id="i-mic" viewBox="0 0 24 24"><rect x="9" y="2" width="6" height="13" rx="3"/><path d="M5 10v2a7 7 0 0 0 14 0v-2m-7 9v3m-4 0h8"/></symbol>
+<symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 5 5L20 7"/></symbol>
+<symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1 1m12 12 1 1M5 19l1-1M18 6l1-1"/></symbol>
+<symbol id="i-moon" viewBox="0 0 24 24"><path d="M20 15a9 9 0 1 1-11-11 8 8 0 0 0 11 11Z"/></symbol>
+<symbol id="i-chevron" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></symbol>
+<symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+</svg>
+<div class="shell">
+<aside class="sidebar">
+<a class="brand" href="#dashboard" data-view="dashboard"><span class="brand-icon"><svg><use href="#i-logo"/></svg></span><span>Interview<span class="brand-accent">Pulse</span><small>Your interview coach</small></span></a>
+<div class="nav-label">WORKSPACE</div>
+<nav aria-label="Main navigation">
+<button class="nav-btn active" data-view="dashboard"><svg><use href="#i-home"/></svg>Dashboard</button>
+<button class="nav-btn" data-view="practice"><svg><use href="#i-play"/></svg>Practice</button>
+<button class="nav-btn" data-view="history"><svg><use href="#i-history"/></svg>Interview history</button>
+<button class="nav-btn" data-view="settings"><svg><use href="#i-settings"/></svg>Settings</button>
+</nav>
+<div class="side-bottom"><div class="side-coach"><span class="side-coach-icon"><svg><use href="#i-sparkle"/></svg></span><strong>Practice pays off.</strong><p>Build confidence, one question at a time.</p><button class="text-link" data-view="practice">Start practicing <svg><use href="#i-arrow"/></svg></button></div><div class="profile"><span class="avatar">P</span><div><strong>Practice workspace</strong><small>Personal learning space</small></div></div></div>
+</aside>
+<main class="main">
+<header class="topbar"><div><div class="crumb">Workspace <span>/</span> <span id="breadcrumb">Dashboard</span></div></div><div class="top-actions"><span class="mode-pill" id="mode-pill"><i></i>Checking mode</span><button class="icon-btn" id="theme-toggle" aria-label="Toggle light and dark theme"><svg><use href="#i-sun"/></svg></button></div></header>
+<section class="view active" id="view-dashboard">
+<div class="heading"><div><p class="kicker"><span></span> YOUR LEARNING JOURNEY</p><h1>Make your next interview count<span class="accent">.</span></h1><p>Practice smarter, get actionable feedback, and interview with confidence.</p></div><button class="primary" data-view="practice"><svg><use href="#i-play"/></svg> New interview <svg><use href="#i-arrow"/></svg></button></div>
+<div class="hero"><div class="hero-content"><div class="hero-pill"><svg><use href="#i-sparkle"/></svg> YOUR PERSONAL INTERVIEW COACH</div><h2>Land your<br>dream role<span>.</span></h2><p>Practice realistic interview questions tailored to your role, and discover exactly where you can improve.</p><button class="hero-btn" data-view="practice">Start mock interview <svg><use href="#i-arrow"/></svg></button></div><div class="hero-art" aria-hidden="true"><div class="glow"></div><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="orbit orbit-three"></div><div class="sphere"><div class="sphere-inner"><svg><use href="#i-logo"/></svg><div class="waves"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div></div><div class="float-tag tag-one"><span>✦</span> Smart feedback</div><div class="float-tag tag-two"><span>✓</span> Practice mode</div><div class="float-dot dot-one"></div><div class="float-dot dot-two"></div></div></div>
+<div class="section-title"><h2>Your performance</h2><button class="text-link" data-view="history">View history <svg><use href="#i-chevron"/></svg></button></div>
+<div class="stats" id="stats"></div>
+<div class="dashboard-bottom"><section class="panel track-panel"><div class="panel-header"><div><h3>Performance trend</h3><p>Your last 7 completed interviews</p></div><span class="chart-key"><i></i> Average score</span></div><div class="trend" id="trend"></div></section><section class="panel next-panel"><div class="panel-header"><div><h3>Pick your practice</h3><p>Find the right interview for you.</p></div></div><div class="mini-practice" id="mini-practice"></div></section></div>
+<div class="section-title"><h2>Recent interviews</h2><button class="text-link" data-view="history">See all <svg><use href="#i-chevron"/></svg></button></div>
+<div class="panel" id="recent"></div>
+</section>
+<section class="view" id="view-practice"><div class="heading"><div><p class="kicker"><span></span> PRACTICE STUDIO</p><h1>Build your confidence<span class="accent">.</span></h1><p>Customize your session and get feedback after every answer.</p></div></div><form id="setup-form" class="setup-grid"><div class="panel setup-main"><div class="panel-header"><div><h3>1. Interview type</h3><p>Choose the skills you want to practice.</p></div></div><div class="type-options" id="type-options"></div><div class="panel-header setup-sub"><div><h3>2. Customize your session</h3><p>Set a role, difficulty, and session length.</p></div></div><label for="role">Target role</label><select id="role" required><option>Software Developer</option><option>Python Developer</option><option>Frontend Developer</option><option>SQL / Data Analyst</option></select><div class="settings-row"><div><label for="difficulty">Difficulty</label><select id="difficulty"><option>Beginner</option><option selected>Intermediate</option><option>Advanced</option></select></div><div><label for="count">Questions</label><select id="count"><option value="3">3 · Quick practice</option><option value="5" selected>5 · Standard</option><option value="8">8 · Deep practice</option></select></div></div><button class="primary wide" type="submit" id="start-btn"><svg><use href="#i-zap"/></svg> Start interview <svg><use href="#i-arrow"/></svg></button><p class="notice" id="setup-status"></p></div><aside class="panel session-guide"><span class="practice-icon purple"><svg><use href="#i-sparkle"/></svg></span><h3>How it works</h3><div class="guide-item"><span>1</span><div><strong>Answer each question</strong><p>Type your response or try voice input on supported browsers.</p></div></div><div class="guide-item"><span>2</span><div><strong>Get instant feedback</strong><p>Review relevance, clarity, depth, and structure.</p></div></div><div class="guide-item"><span>3</span><div><strong>Track your progress</strong><p>Review scores and improve with each completed session.</p></div></div></aside></form></section>
+<section class="view" id="view-interview"><div id="interview-content"></div></section>
+<section class="view" id="view-history"><div class="heading"><div><p class="kicker"><span></span> YOUR PROGRESS</p><h1>Interview history<span class="accent">.</span></h1><p>Revisit your sessions, feedback, and performance.</p></div><button class="primary" data-view="practice">New interview <svg><use href="#i-arrow"/></svg></button></div><div class="panel"><div class="panel-header"><div><h3>All sessions</h3><p id="history-count"></p></div><select id="history-filter" aria-label="Filter interview history"><option value="all">All sessions</option><option value="completed">Completed</option><option value="in-progress">In progress</option></select></div><div id="history-list"></div></div></section>
+<section class="view" id="view-settings"><div class="heading"><div><p class="kicker"><span></span> MAKE IT YOURS</p><h1>Settings<span class="accent">.</span></h1><p>Personalize your interview workspace.</p></div></div><div class="panel settings-panel"><h3>Appearance</h3><p>Pick a color theme. Your choice is saved on this device.</p><div class="themes" id="themes"></div></div><div class="panel settings-panel"><h3>Evaluation &amp; storage</h3><p id="system-info">Checking configuration…</p><p>To enable AI-generated questions and feedback, configure an API key in the server's .env file. The offline mode uses a keyword-and-structure rubric, not a language model. Your practice sessions are saved in the configured database and scoped to this browser's session.</p></div></section>
+<footer>InterviewPulse <span>·</span> Built for interview preparation</footer>
+</main></div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body></html>
